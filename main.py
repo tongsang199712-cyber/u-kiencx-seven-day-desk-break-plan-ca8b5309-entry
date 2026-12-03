@@ -57,6 +57,7 @@ ENTRY_LINE = (
     "Sun — Walk & reset: 5-min walk, roll shoulders, 5 deep breaths. Small breaks daily beat one big stretch."
 )
 
+MIN_CHARS = 1
 MAX_CHARS = 1000
 
 # ---------------------------------------------------------------------------
@@ -65,7 +66,7 @@ MAX_CHARS = 1000
 
 
 def check_not_empty(text: str) -> None:
-    if len(text) == 0:
+    if len(text) < MIN_CHARS:
         raise ValueError("gate: entry text is empty")
 
 
